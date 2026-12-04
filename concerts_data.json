@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T06:02:30Z",
+  "scraped_at": "2026-12-04T14:12:24Z",
   "concerts": [
     {
       "id": "6da006bacf4a",
@@ -310,6 +310,46 @@
       "country": "United States",
       "venue": "Turner Hall Ballroom",
       "source_url": "https://www.sammyrae.com/gigs-hangs"
+    },
+    {
+      "id": "e3db8e061db3",
+      "artist": "Couch",
+      "date": "2027-03-30",
+      "city": "Fremantle",
+      "state": null,
+      "country": "Australia",
+      "venue": "Freo Social",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "a0e4040c58c3",
+      "artist": "Couch",
+      "date": "2027-04-01",
+      "city": "Brisbane",
+      "state": null,
+      "country": "QLD",
+      "venue": "The Princess Theatre",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "0ed4124d30be",
+      "artist": "Couch",
+      "date": "2027-04-02",
+      "city": "Sydney",
+      "state": null,
+      "country": "Australia",
+      "venue": "The Metro Theatre",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "03bb934fee77",
+      "artist": "Couch",
+      "date": "2027-04-03",
+      "city": "Melbourne",
+      "state": null,
+      "country": "Australia",
+      "venue": "The Croxton Bandroom",
+      "source_url": "https://www.couchtheband.com/tour"
     },
     {
       "id": "3cee62f4384a",
