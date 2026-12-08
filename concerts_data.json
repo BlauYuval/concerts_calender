@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-07T18:11:26Z",
+  "scraped_at": "2026-12-08T17:32:53Z",
   "concerts": [
     {
       "id": "6da006bacf4a",
@@ -352,6 +352,66 @@
       "source_url": "https://www.couchtheband.com/tour"
     },
     {
+      "id": "98efd24771f9",
+      "artist": "Couch",
+      "date": "2027-04-08",
+      "city": "Portland",
+      "state": "ME",
+      "country": "United States",
+      "venue": "State Theatre",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "cfd644c2ead7",
+      "artist": "Couch",
+      "date": "2027-04-09",
+      "city": "South Burlington",
+      "state": "VT",
+      "country": "United States",
+      "venue": "Higher Ground",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "f11b79694da9",
+      "artist": "Couch",
+      "date": "2027-04-10",
+      "city": "Montreal",
+      "state": "QC",
+      "country": "Canada",
+      "venue": "Le National",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "3da97c25b749",
+      "artist": "Couch",
+      "date": "2027-04-14",
+      "city": "Albany",
+      "state": "NY",
+      "country": "United States",
+      "venue": "Lark Hall",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "363bd679f510",
+      "artist": "Couch",
+      "date": "2027-04-16",
+      "city": "Cleveland",
+      "state": "OH",
+      "country": "United States",
+      "venue": "Globe Iron",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "83e345e09345",
+      "artist": "Couch",
+      "date": "2027-04-17",
+      "city": "Lansing",
+      "state": "MI",
+      "country": "United States",
+      "venue": "Grewal Hall",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
       "id": "3cee62f4384a",
       "artist": "Sammy Rae & The Friends",
       "date": "2027-04-17",
@@ -360,6 +420,16 @@
       "country": "Germany",
       "venue": "Ampere",
       "source_url": "https://www.sammyrae.com/gigs-hangs"
+    },
+    {
+      "id": "23314daa7bb2",
+      "artist": "Couch",
+      "date": "2027-04-18",
+      "city": "Milwaukee",
+      "state": "WI",
+      "country": "United States",
+      "venue": "Turner Hall Ballroom",
+      "source_url": "https://www.couchtheband.com/tour"
     },
     {
       "id": "97e5f466bf1b",
@@ -392,6 +462,16 @@
       "source_url": "https://www.sammyrae.com/gigs-hangs"
     },
     {
+      "id": "bfe01df76649",
+      "artist": "Couch",
+      "date": "2027-04-23",
+      "city": "Harrisburg",
+      "state": "PA",
+      "country": "United States",
+      "venue": "XL Live",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
       "id": "e06ed7d65b7d",
       "artist": "Sammy Rae & The Friends",
       "date": "2027-04-23",
@@ -400,6 +480,16 @@
       "country": "United Kingdom",
       "venue": "Barrowland Ballroom",
       "source_url": "https://www.sammyrae.com/gigs-hangs"
+    },
+    {
+      "id": "f892af9ba600",
+      "artist": "Couch",
+      "date": "2027-04-24",
+      "city": "Asbury Park",
+      "state": "NJ",
+      "country": "United States",
+      "venue": "The Stone Pony",
+      "source_url": "https://www.couchtheband.com/tour"
     },
     {
       "id": "8a50c987df3b",
@@ -432,6 +522,16 @@
       "source_url": "https://www.sammyrae.com/gigs-hangs"
     },
     {
+      "id": "aaf0768e27dc",
+      "artist": "Couch",
+      "date": "2027-04-29",
+      "city": "Berkeley",
+      "state": null,
+      "country": "Canada",
+      "venue": "The UC Theatre",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
       "id": "09eae38965bb",
       "artist": "Sammy Rae & The Friends",
       "date": "2027-04-29",
@@ -450,6 +550,86 @@
       "country": "United Kingdom",
       "venue": "O2 Forum Kentish Town",
       "source_url": "https://www.sammyrae.com/gigs-hangs"
+    },
+    {
+      "id": "e92f6d91d3df",
+      "artist": "Couch",
+      "date": "2027-05-01",
+      "city": "San Diego",
+      "state": null,
+      "country": "Canada",
+      "venue": "The Observatory North Park",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "d50b00df896c",
+      "artist": "Couch",
+      "date": "2027-05-02",
+      "city": "Santa Ana",
+      "state": null,
+      "country": "Canada",
+      "venue": "The Observatory",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "9b4e5eb2ae12",
+      "artist": "Couch",
+      "date": "2027-05-04",
+      "city": "Phoenix",
+      "state": "AZ",
+      "country": "United States",
+      "venue": "Walter Studios",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "30000ec28cec",
+      "artist": "Couch",
+      "date": "2027-05-07",
+      "city": "Tulsa",
+      "state": "OK",
+      "country": "United States",
+      "venue": "The Vanguard",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "36e4805060ea",
+      "artist": "Couch",
+      "date": "2027-05-08",
+      "city": "Oklahoma City",
+      "state": "OK",
+      "country": "United States",
+      "venue": "Beer City Music Hall",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "ac8c03965ecf",
+      "artist": "Couch",
+      "date": "2027-05-09",
+      "city": "Kansas City",
+      "state": "MO",
+      "country": "United States",
+      "venue": "The Truman",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "b447d3a59930",
+      "artist": "Couch",
+      "date": "2027-05-11",
+      "city": "Omaha",
+      "state": "NE",
+      "country": "United States",
+      "venue": "The Waiting Room Lounge",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "ab3ee0f8e4a6",
+      "artist": "Couch",
+      "date": "2027-05-12",
+      "city": "Des Moines",
+      "state": "IA",
+      "country": "United States",
+      "venue": "Wooly's",
+      "source_url": "https://www.couchtheband.com/tour"
     },
     {
       "id": "d978e241b4dc",
