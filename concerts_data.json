@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-08T17:32:53Z",
+  "scraped_at": "2026-12-09T19:55:58Z",
   "concerts": [
     {
       "id": "6da006bacf4a",
@@ -612,23 +612,23 @@
       "source_url": "https://www.couchtheband.com/tour"
     },
     {
-      "id": "b447d3a59930",
+      "id": "0fbed75b8e7a",
       "artist": "Couch",
       "date": "2027-05-11",
-      "city": "Omaha",
-      "state": "NE",
-      "country": "United States",
-      "venue": "The Waiting Room Lounge",
-      "source_url": "https://www.couchtheband.com/tour"
-    },
-    {
-      "id": "ab3ee0f8e4a6",
-      "artist": "Couch",
-      "date": "2027-05-12",
       "city": "Des Moines",
       "state": "IA",
       "country": "United States",
       "venue": "Wooly's",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
+    {
+      "id": "945709d1eea6",
+      "artist": "Couch",
+      "date": "2027-05-12",
+      "city": "Omaha",
+      "state": "NE",
+      "country": "United States",
+      "venue": "The Waiting Room Lounge",
       "source_url": "https://www.couchtheband.com/tour"
     },
     {
