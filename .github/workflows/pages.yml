@@ -4,7 +4,12 @@ on:
   push:
     branches: [main]
     paths:
-      - concerts_calendar.html   # only redeploy when the calendar changes
+      - concerts_calendar.html
+  # A push made with GITHUB_TOKEN does not trigger a push workflow.
+  workflow_run:
+    workflows: ["Scrape & Rebuild Calendar"]
+    branches: [main]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -18,6 +23,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
