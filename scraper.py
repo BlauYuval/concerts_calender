@@ -40,6 +40,9 @@ COUNTRY_CODES: dict[str, str] = {
     "ES": "Spain",          "PT": "Portugal",
     "FI": "Finland",        "HU": "Hungary",
     "CZ": "Czech Republic",
+    "PH": "Philippines",    "TH": "Thailand",
+    "ZA": "South Africa",   "JP": "Japan",
+    "ID": "Indonesia",      "IN": "India",
 }
 
 # Full-name aliases for regions/countries not in COUNTRY_CODES keys
@@ -114,6 +117,11 @@ CITY_LOOKUP: dict[str, tuple[Optional[str], str]] = {
     "melbourne":     (None, "Australia"),
     "sydney":        (None, "Australia"),
     "brisbane":      (None, "Australia"),
+    "berkeley":      ("CA", "United States"),
+    "san diego":     ("CA", "United States"),
+    "santa ana":     ("CA", "United States"),
+    "jakarta":       (None, "Indonesia"),
+    "mumbai":        (None, "India"),
     "auckland":      (None, "New Zealand"),
     "nantucket":     ("MA", "United States"),
     "shelburne":     ("VT", "United States"),
@@ -202,6 +210,14 @@ def normalize_location(raw: str) -> dict:
         city      = parts[0]
         region    = parts[-1].strip()
         region_up = region.upper()
+        entry = CITY_LOOKUP.get(city.lower())
+
+        if region_up == "QLD":
+            return {"city": city, "state": region_up, "country": "Australia"}
+
+        # These codes can represent either a country or a US state.
+        if region_up in ("ID", "IN") and entry and entry[1] == COUNTRY_CODES[region_up]:
+            return {"city": city, "state": None, "country": entry[1]}
 
         # Codes that are simultaneously a US state (or CA province) AND an ISO country code:
         #   CA = California  / Canada
@@ -209,7 +225,6 @@ def normalize_location(raw: str) -> dict:
         #   NL = Newfoundland/ Netherlands
         # For these we consult CITY_LOOKUP to disambiguate; all others are unambiguous.
         if region_up in ("CA", "DE", "NL"):
-            entry = CITY_LOOKUP.get(city.lower())
             if entry:
                 return {"city": city, "state": entry[0], "country": entry[1]}
             # Unknown city: default to the country-code interpretation

@@ -485,6 +485,8 @@ def build_html(scraped_at: str, concerts: list) -> str:
       'Sweden': '🇸🇪', 'Italy': '🇮🇹', 'Switzerland': '🇨🇭',
       'Poland': '🇵🇱', 'Ireland': '🇮🇪', 'Australia': '🇦🇺',
       'New Zealand': '🇳🇿', 'Austria': '🇦🇹', 'Spain': '🇪🇸',
+      'Philippines': '🇵🇭', 'Thailand': '🇹🇭', 'South Africa': '🇿🇦',
+      'Japan': '🇯🇵', 'Indonesia': '🇮🇩', 'India': '🇮🇳',
     }};
     return flags[country] || '🌍';
   }}
