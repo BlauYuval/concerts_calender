@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-12T18:04:35Z",
+  "scraped_at": "2026-12-12T18:06:18Z",
   "concerts": [
     {
       "id": "6da006bacf4a",
@@ -7,7 +7,7 @@
       "date": "2027-01-14",
       "city": "Manila",
       "state": null,
-      "country": "PH",
+      "country": "Philippines",
       "venue": "Lalala",
       "source_url": "https://www.oliviadeano.com/#tour"
     },
@@ -16,8 +16,8 @@
       "artist": "Olivia Dean",
       "date": "2027-01-17",
       "city": "Jakarta",
-      "state": "ID",
-      "country": "United States",
+      "state": null,
+      "country": "Indonesia",
       "venue": "Lalala",
       "source_url": "https://www.oliviadeano.com/#tour"
     },
@@ -27,7 +27,7 @@
       "date": "2027-01-20",
       "city": "Bangkok",
       "state": null,
-      "country": "TH",
+      "country": "Thailand",
       "venue": "Lalala",
       "source_url": "https://www.oliviadeano.com/#tour"
     },
@@ -36,8 +36,8 @@
       "artist": "Olivia Dean",
       "date": "2027-01-24",
       "city": "Mumbai",
-      "state": "IN",
-      "country": "United States",
+      "state": null,
+      "country": "India",
       "venue": "Lollapalooza",
       "source_url": "https://www.oliviadeano.com/#tour"
     },
@@ -47,7 +47,7 @@
       "date": "2027-01-29",
       "city": "Cape Town",
       "state": null,
-      "country": "ZA",
+      "country": "South Africa",
       "venue": "Milk + Cookies",
       "source_url": "https://www.oliviadeano.com/#tour"
     },
@@ -57,7 +57,7 @@
       "date": "2027-01-31",
       "city": "Johannesburg",
       "state": null,
-      "country": "ZA",
+      "country": "South Africa",
       "venue": "Milk + Cookies",
       "source_url": "https://www.oliviadeano.com/#tour"
     },
@@ -67,7 +67,7 @@
       "date": "2027-02-11",
       "city": "Yokohama",
       "state": null,
-      "country": "JP",
+      "country": "Japan",
       "venue": "K-Arena",
       "source_url": "https://www.oliviadeano.com/#tour"
     },
@@ -326,8 +326,8 @@
       "artist": "Couch",
       "date": "2027-04-01",
       "city": "Brisbane",
-      "state": null,
-      "country": "QLD",
+      "state": "QLD",
+      "country": "Australia",
       "venue": "The Princess Theatre",
       "source_url": "https://www.couchtheband.com/tour"
     },
@@ -526,8 +526,8 @@
       "artist": "Couch",
       "date": "2027-04-29",
       "city": "Berkeley",
-      "state": null,
-      "country": "Canada",
+      "state": "CA",
+      "country": "United States",
       "venue": "The UC Theatre",
       "source_url": "https://www.couchtheband.com/tour"
     },
@@ -556,8 +556,8 @@
       "artist": "Couch",
       "date": "2027-05-01",
       "city": "San Diego",
-      "state": null,
-      "country": "Canada",
+      "state": "CA",
+      "country": "United States",
       "venue": "The Observatory North Park",
       "source_url": "https://www.couchtheband.com/tour"
     },
@@ -566,8 +566,8 @@
       "artist": "Couch",
       "date": "2027-05-02",
       "city": "Santa Ana",
-      "state": null,
-      "country": "Canada",
+      "state": "CA",
+      "country": "United States",
       "venue": "The Observatory",
       "source_url": "https://www.couchtheband.com/tour"
     },
