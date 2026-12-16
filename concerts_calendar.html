@@ -323,7 +323,7 @@
 <header class="site-header">
   <div class="header-inner">
     <div class="site-title">Concert Calendar <span>/ upcoming shows</span></div>
-    <div class="stats" id="stats">66 upcoming · 66 total · updated 16 Dec 2026, 01:50 UTC</div>
+    <div class="stats" id="stats">66 upcoming · 66 total · updated 16 Dec 2026, 16:37 UTC</div>
   </div>
 </header>
 
@@ -477,7 +477,7 @@
     // Update stats
     const upcoming = filtered.filter(c => c.date >= today).length;
     document.getElementById('stats').textContent =
-      `${upcoming} upcoming · ${filtered.length} shown · updated 16 Dec 2026, 01:50 UTC`;
+      `${upcoming} upcoming · ${filtered.length} shown · updated 16 Dec 2026, 16:37 UTC`;
   }
 
   function toggleArtist(btn) {
