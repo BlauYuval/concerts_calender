@@ -1,6 +1,16 @@
 {
-  "scraped_at": "2026-12-15T00:13:26Z",
+  "scraped_at": "2026-12-16T01:50:09Z",
   "concerts": [
+    {
+      "id": "643a4a9fa157",
+      "artist": "Couch",
+      "date": "2026-12-31",
+      "city": "Boston",
+      "state": "MA",
+      "country": "United States",
+      "venue": "First Night Boston",
+      "source_url": "https://www.couchtheband.com/tour"
+    },
     {
       "id": "6da006bacf4a",
       "artist": "Olivia Dean",
@@ -639,6 +649,16 @@
       "state": "MT",
       "country": "United States",
       "venue": "Zootown Festival",
+      "source_url": "https://www.sammyrae.com/gigs-hangs"
+    },
+    {
+      "id": "8d711658d812",
+      "artist": "Sammy Rae & The Friends",
+      "date": "2027-06-19",
+      "city": "Telluride",
+      "state": "CO",
+      "country": "United States",
+      "venue": "Telluride Blues & Brews Festival",
       "source_url": "https://www.sammyrae.com/gigs-hangs"
     }
   ]
