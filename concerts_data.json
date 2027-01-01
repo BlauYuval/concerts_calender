@@ -1,16 +1,6 @@
 {
-  "scraped_at": "2026-12-31T13:47:16Z",
+  "scraped_at": "2027-01-01T14:22:33Z",
   "concerts": [
-    {
-      "id": "643a4a9fa157",
-      "artist": "Couch",
-      "date": "2026-12-31",
-      "city": "Boston",
-      "state": "MA",
-      "country": "United States",
-      "venue": "First Night Boston",
-      "source_url": "https://www.couchtheband.com/tour"
-    },
     {
       "id": "6da006bacf4a",
       "artist": "Olivia Dean",
